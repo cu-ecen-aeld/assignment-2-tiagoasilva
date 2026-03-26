@@ -15,8 +15,6 @@
 void test_validate_my_username()
 {
 	const char * my_username_value_hardcoded = my_username();
-	printf("my_username_value_hardcoded: %s\n", my_username_value_hardcoded);
 	char * my_username_value_from_file = malloc_username_from_conf_file();
-	printf("my_username_value_from_file: %s\n", my_username_value_from_file);
 	TEST_ASSERT_EQUAL_STRING_MESSAGE(my_username_value_hardcoded, my_username_value_from_file, "Usernames are not equal");
 }

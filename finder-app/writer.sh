@@ -7,7 +7,7 @@ WRITESTR=""
 
 if [ $# -lt 2 ]
 then
-	echo "You need to pass the file ans string. Example: writer.sh /tmp/aesd/assignment1/sample.txt ios"
+	echo "You need to pass the file and string. Example: writer.sh /tmp/aesd/assignment1/sample.txt ios"
 	exit 1
 else
 	WRITEFILE=$1
