@@ -1,4 +1,4 @@
-TARGET_EXEC := writer.out
+TARGET_EXEC := writer
 SRC_FILES := writer.c
 
 CC := $(CROSS_COMPILE)gcc
